@@ -78,3 +78,7 @@ add_compile_definitions(UNICODE _UNICODE)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_subdirectory(src/gui)
+
+# 重走线：src/tutorial/from_bare_to_framework 下每个编号目录一个
+# checkpoint、一个 exe，目录自动发现，不用回头改 CMake。
+add_subdirectory(src/tutorial/from_bare_to_framework)
